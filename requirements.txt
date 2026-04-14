@@ -1,0 +1,32 @@
+# Web 框架
+fastapi==0.110.0
+uvicorn[standard]==0.27.0
+pydantic==2.6.1
+pyyaml==6.0.1
+python-dotenv==1.0.0
+
+# RAG
+langchain==0.1.20
+langchain-community==0.0.38
+chromadb==0.4.22
+sentence-transformers
+langchain-text-splitters==0.0.1
+
+# PDF
+pymupdf==1.24.2
+pdfplumber==0.10.4
+
+# 模型
+transformers
+accelerate==0.27.0
+bitsandbytes==0.42.0
+tiktoken==0.6.0
+
+# 科学计算
+numpy==1.26.4
+scipy==1.11.4
+scikit-learn==1.3.2
+
+# 工具
+tqdm
+sqlalchemy==2.0.25

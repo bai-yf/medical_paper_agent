@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# 数据文件
+data/vector_db/
+data/processed/
+data/memory/
+*.pdf
+
+# 模型文件
+models/
+*.bin
+*.safetensors
+
+# 环境
+.env
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
